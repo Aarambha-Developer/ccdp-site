@@ -164,6 +164,7 @@ section{position:relative}
 .bank b{font-weight:600;text-align:right;display:flex;align-items:center;gap:.6rem}
 .copy{font-size:.68rem;padding:.3rem .6rem;border:1px solid rgba(255,255,255,.25);border-radius:6px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
 .copy:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.bankbox summary{display:inline-flex;margin-top:1.4rem;cursor:pointer;list-style:none}.bankbox summary::-webkit-details-marker{display:none}.bank b{flex-wrap:wrap;justify-content:flex-end}.bank span{flex-shrink:0}
 .note{font-size:.8rem;color:rgba(246,240,229,.5);margin-top:1rem;font-style:italic}
 .impact{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem}
 .impact div{border-top:1px solid rgba(255,255,255,.2);padding-top:1rem}
@@ -290,7 +291,7 @@ footer li{list-style:none;margin:.45rem 0}
       <a href="#about" data-r="about">About Us</a>
       <div class="dd"><button aria-expanded="false" aria-controls="dd-projects">Our Projects <span aria-hidden="true">▾</span></button>
         <div class="dd-panel" id="dd-projects"><div>
-          <a href="#odahare-school">Odahare Village School</a>
+          <a href="#odhare-school">Odhare Village School</a>
           <a href="#scholarship">Scholarship Programme</a>
           <a href="#children-home">Children Home</a>
           <a href="#farm">The Farm</a>
@@ -310,12 +311,13 @@ footer li{list-style:none;margin:.45rem 0}
   <a href="#home">Home</a>
   <a href="#about">About Us</a>
   <a href="#projects">Our Projects</a>
-  <a class="sub" href="#odahare-school">Odahare Village School</a>
+  <a class="sub" href="#odhare-school">Odhare Village School</a>
   <a class="sub" href="#scholarship">Scholarship Programme</a>
   <a class="sub" href="#children-home">Children Home</a>
   <a class="sub" href="#farm">The Farm</a>
   <a href="#stories">Stories</a>
   <a href="#gallery">Gallery</a>
+  <a href="#newsletter">Newsletter</a>
   <a href="#donate" style="color:var(--gold)">Donate</a>
 </div>
 
@@ -338,11 +340,12 @@ footer li{list-style:none;margin:.45rem 0}
         <h4>Explore</h4>
         <ul>
           <li><a href="#about">About Us</a></li>
-          <li><a href="#odahare-school">Odahare Village School</a></li>
+          <li><a href="#odhare-school">Odhare Village School</a></li>
           <li><a href="#scholarship">Scholarship Programme</a></li>
           <li><a href="#children-home">Children Home</a></li>
           <li><a href="#farm">The Farm</a></li>
           <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
           <li><a href="#donate">Donate</a></li>
         </ul>
       </div>
@@ -351,7 +354,7 @@ footer li{list-style:none;margin:.45rem 0}
         <ul>
           <li>Pokhara-15, Dhungesanghu<br>Kaski, Gandaki Province<br>Nepal</li>
           <li style="margin-top:1rem"><a href="mailto:ccdpnepal@gmail.com">ccdpnepal@gmail.com</a></li>
-          <li><a href="tel:+9779800000000">+977 98XX-XXXXXX</a></li>
+          <li><a href="tel:+97761434534">061-434534</a><br><a href="tel:+9779846208614">9846208614</a><br><a href="tel:+9779846384856">9846384856</a></li>
           <li style="margin-top:1rem;font-size:.8rem;opacity:.7">Reg. No. 2973/069<br>SWC Affiliation No. 37106</li>
         </ul>
       </div>
@@ -390,14 +393,14 @@ footer li{list-style:none;margin:.45rem 0}
 <script>
 /* ============ DATA ============ */
 const PHOTOS = [
- // Odahare Village School
- {f:'odahare-village-school-featured.jpg',p:'odahare-school',t:'Lessons beneath the old tree',c:'In Odahare the classroom often moves outdoors, where children write and draw in the shade of the village’s great tree.'},
- {f:'odahare-village-school-1.jpg',p:'odahare-school',t:'A quiet moment',c:'A young artist pauses from her drawing at the foot of the tree.'},
- {f:'odahare-village-school-2.jpg',p:'odahare-school',t:'Lost in the page',c:'Pencil, paper and a whole afternoon to imagine.'},
- {f:'odahare-village-school-3.jpg',p:'odahare-school',t:'Colour coming to life',c:'Every drawing is a small act of creativity — and of confidence.'},
- {f:'odahare-village-school-4.jpg',p:'odahare-school',t:'Families at the heart',c:'We believe children thrive best at home, with the people who love them.'},
- {f:'odahare-village-school-5.jpg',p:'odahare-school',t:'A shy smile, a bright mind',c:'Between sketches, a student looks up with a grin.'},
- {f:'odahare-village-school-6.jpg',p:'odahare-school',t:'Art in the open air',c:'Village school students drawing together, side by side in the shade.'},
+ // Odhare Village School
+ {f:'odhare-village-school-featured.jpg',p:'odhare-school',t:'Lessons beneath the old tree',c:'In Odhare the classroom often moves outdoors, where children write and draw in the shade of the village’s great tree.'},
+ {f:'odhare-village-school-1.jpg',p:'odhare-school',t:'A quiet moment',c:'A young artist pauses from her drawing at the foot of the tree.'},
+ {f:'odhare-village-school-2.jpg',p:'odhare-school',t:'Lost in the page',c:'Pencil, paper and a whole afternoon to imagine.'},
+ {f:'odhare-village-school-3.jpg',p:'odhare-school',t:'Colour coming to life',c:'Every drawing is a small act of creativity — and of confidence.'},
+ {f:'odhare-village-school-4.jpg',p:'odhare-school',t:'Families at the heart',c:'We believe children thrive best at home, with the people who love them.'},
+ {f:'odhare-village-school-5.jpg',p:'odhare-school',t:'A shy smile, a bright mind',c:'Between sketches, a student looks up with a grin.'},
+ {f:'odhare-village-school-6.jpg',p:'odhare-school',t:'Art in the open air',c:'Village school students drawing together, side by side in the shade.'},
  // Scholarship
  {f:'scholarship-featured.jpg',p:'scholarship',t:'Books in hand',c:'A scholarship student holds the books that keep him in the classroom.'},
  {f:'scholarship-1.jpg',p:'scholarship',t:'A new school bag',c:'A simple gift of school supplies can mean a whole new year of learning.'},
@@ -422,7 +425,7 @@ const PHOTOS = [
  {f:'children-home-8.jpg',p:'children-home',t:'Mealtime',c:'Warm, nourishing meals shared around one table.'},
  {f:'children-home-9.jpg',p:'children-home',t:'Dal bhat together',c:'Home-cooked food, eaten as a family.'},
  // Farm
- {f:'farm-featured.jpg',p:'farm',t:'Where the future grows',c:'Banana groves on CCDP’s young farm in Odahare, looking out over the hills.'},
+ {f:'farm-featured.jpg',p:'farm',t:'Where the future grows',c:'Banana groves on CCDP’s young farm in Odhare, looking out over the hills.'},
 ];
 const BOARD = [
  ['ram-prasad-sharma','Ram Prasad Sharma','Chairman','e'],
@@ -439,13 +442,13 @@ const BOARD = [
  ['dhanu-giri','Dhanu Giri','Advisor','a'],
 ];
 const PROJECTS = {
- 'odahare-school':{
-   n:'01',title:'Odahare Village School',img:'odahare-village-school-featured.jpg',
+ 'odhare-school':{
+   n:'01',title:'Odhare Village School',img:'odhare-village-school-featured.jpg',
    short:'Learning, art and play under the village tree — so children can grow up at home.',
    hero:'A school rooted in the village — so children never have to leave home to learn.',
    intro:[
     'At CCDP we hold one conviction above all: <em>children are best cared for in their own homes</em>, surrounded by the families and communities who love them. So rather than taking children away to find opportunity, we bring opportunity to them.',
-    'In Odahare village we created a small village school. Children from local families receive educational support — books, materials and steady encouragement — along with the creative activities that make learning joyful. On many days the classroom moves outdoors, and the children gather to draw and paint in the shade of the great tree at the centre of the village.',
+    'In Odhare village we created a small village school. Children from local families receive educational support — books, materials and steady encouragement — along with the creative activities that make learning joyful. On many days the classroom moves outdoors, and the children gather to draw and paint in the shade of the great tree at the centre of the village.',
     'It is simple, it is local, and it works: children stay with their parents, families stay together, and a whole village watches its young ones grow.'
    ],
    quote:['One child, one teacher, one book, one pen can change the world.','Malala Yousafzai'],
@@ -477,21 +480,21 @@ const PROJECTS = {
  },
  'farm':{
    n:'04',title:'The Farm',img:'farm-featured.jpg',
-   short:'A newly-started farm in Odahare, growing a sustainable future for every project.',
+   short:'A newly-started farm in Odhare, growing a sustainable future for every project.',
    hero:'Planting today the harvest that will sustain tomorrow.',
    intro:[
     'Everything CCDP does — the village school, the scholarships, the Children Home — depends today on the generosity of friends in Nepal and around the world. We are deeply grateful. But we also dream of a future where this work can <em>sustain itself</em>.',
-    'That is why we have started a farm on land in Odahare village. Banana groves are already taking root on the hillside, and our plan is to grow income-generating farming that supports CCDP’s projects and creates work and opportunity for the villagers around it.',
-    'The farm has only just begun, and this is where we need support the most. In time we hope it will also be home to a small children’s home and, one day, a school — so that Odahare can become a complete, self-sustaining centre of care.'
+    'That is why we have started a farm on land in Odhare village. Banana groves are already taking root on the hillside, and our plan is to grow income-generating farming that supports CCDP’s projects and creates work and opportunity for the villagers around it.',
+    'The farm has only just begun, and this is where we need support the most. In time we hope it will also be home to a small children’s home and, one day, a school — so that Odhare can become a complete, self-sustaining centre of care.'
    ],
    quote:['The best time to plant a tree was twenty years ago. The second best time is now.','Proverb'],
-   feats:[['🌱','Just started','Young banana groves and the first plots are in the ground.'],['⟳','Self-sustaining','Farm income will help fund children’s education and care.'],['☺','Village livelihoods','Farming work and produce that benefit Odahare’s families.'],['⌂','Room to grow','Future plans include a six-room children home and a school.']]
+   feats:[['🌱','Just started','Young banana groves and the first plots are in the ground.'],['⟳','Self-sustaining','Farm income will help fund children’s education and care.'],['☺','Village livelihoods','Farming work and produce that benefit Odhare’s families.'],['⌂','Room to grow','Future plans include a six-room children home and a school.']]
  }
 };
-const PORDER=['odahare-school','scholarship','children-home','farm'];
+const PORDER=['odhare-school','scholarship','children-home','farm'];
 const STORIES = {
  'story-shankar':{kind:'Founder’s story',title:'Shankar’s Story',img:'shankar-portrait.jpg',short:'From a childhood of poverty and illness to “father” of hundreds of children — the dream that became CCDP.'},
- 'story-shristhi':{kind:'A student’s journey',title:'Shristhi’s Story',img:'shristhi.jpg',short:'How steady support through school helped one girl step confidently toward her future.'},
+ 'story-shristi':{kind:'A student’s journey',title:'Shristi’s Story',img:'shristi.jpg',short:'How steady support through school helped one girl step confidently toward her future.'},
  'story-agm':{kind:'News · September 2026',title:'14th AGM & New Board',img:'agm-featured-image.jpg',short:'Members gathered at the Children Home for our 14th Annual General Assembly and introduced the executive committee.'}
 };
 
@@ -537,6 +540,17 @@ const storyCards=()=>`<div class="stories">${Object.entries(STORIES).map(([k,s])
   <a class="scard reveal" href="#${k}"><div class="ph"><img src="${img(s.img)}" alt="${s.title}" loading="lazy"></div>
   <div class="tx"><div class="kind">${s.kind}</div><h3>${s.title}</h3><p>${s.short}</p><span class="more">Read the story <span class="arrow">→</span></span></div></a>`).join('')}</div>`;
 
+const newsletterSection=()=>`
+<section class="pad" id="newsletter-sec"><div class="wrap">
+  <div class="eyebrow reveal">Newsletter</div>
+  <h2 class="section-title reveal">Christmas &amp; New Year <em>2026/27</em></h2>
+  <p class="lede reveal">Read our latest newsletter in English or Nepali.</p>
+  <div class="reveal" style="display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.6rem">
+    <a class="btn btn-dark" href="newsletter/CCDP-Newsletter-Christmas-2026.pdf" target="_blank" rel="noopener">English (PDF) <span class="arrow">→</span></a>
+    <a class="btn btn-gold" href="newsletter/CCDP-Newsletter-Christmas-2026-Nepali.pdf" target="_blank" rel="noopener">नेपाली (PDF) <span class="arrow">→</span></a>
+  </div>
+</div></section>`;
+
 const donateSection=()=>`
 <section class="donate pad" id="donate-sec">
   <div class="bgimg" style="background-image:url(${img('scholarship-5.jpg')})"></div>
@@ -565,14 +579,24 @@ const donateSection=()=>`
         <div class="eyebrow">International transfer</div>
         <h3>Bank transfer (SWIFT)</h3>
         <p>For larger gifts, churches and partner organisations, please transfer directly to our account in Nepal.</p>
+        <details class="bankbox">
+        <summary class="btn btn-gold">View bank details</summary>
         <div class="bank">
-          <div><span>Account name</span><b>Creative Children Development Programme <button class="copy" data-c="Creative Children Development Programme">Copy</button></b></div>
-          <div><span>Bank</span><b>[Bank name], Pokhara Branch</b></div>
-          <div><span>Account no.</span><b>XXXX XXXX XXXX <button class="copy" data-c="XXXXXXXXXXXX">Copy</button></b></div>
-          <div><span>SWIFT / BIC</span><b>XXXXNPKA <button class="copy" data-c="XXXXNPKA">Copy</button></b></div>
-          <div><span>Bank address</span><b>Pokhara, Kaski, Nepal</b></div>
+          <div><span>Bank</span><b>Standard Chartered Bank Nepal Limited</b></div>
+          <div><span>Address</span><b>Post Box No. 08, New Road, Pokhara, Kaski, Nepal</b></div>
+          <div><span>Account name</span><b>Creative Children Development Programme (CCDP), Pokhara-15, Kaski, Nepal <button class="copy" data-c="Creative Children Development Programme (CCDP), Pokhara-15, Kaski, Nepal">Copy</button></b></div>
+          <div><span>Account no.</span><b>18-2474824-01 <button class="copy" data-c="18-2474824-01">Copy</button></b></div>
+          <div><span>SWIFT code</span><b>SCBLNPKA <button class="copy" data-c="SCBLNPKA">Copy</button></b></div>
         </div>
-        <p class="note">Bank details are placeholders and will be updated. After transferring, please email <b>ccdpnepal@gmail.com</b> so we can thank you.</p>
+        <div class="bank">
+          <div><span>Bank</span><b>Machhapuchre Bank Pvt. Limited Nepal</b></div>
+          <div><span>Address</span><b>Ammarsingh Chowk-10, Pokhara, Kaski, Nepal</b></div>
+          <div><span>Account name</span><b>Creative Children Development Programme (CCDP), Pokhara-15, Kaski, Nepal <button class="copy" data-c="Creative Children Development Programme (CCDP), Pokhara-15, Kaski, Nepal">Copy</button></b></div>
+          <div><span>Account no.</span><b>00700029692400017 <button class="copy" data-c="00700029692400017">Copy</button></b></div>
+          <div><span>SWIFT code</span><b>MBLNNPKA <button class="copy" data-c="MBLNNPKA">Copy</button></b></div>
+        </div>
+        </details>
+        <p class="note">After transferring, please email <b>ccdpnepal@gmail.com</b> or call <b>061-434534</b>, <b>9846208614</b> or <b>9846384856</b> so we can thank you.</p>
       </div>
     </div>
   </div>
@@ -639,6 +663,7 @@ function pageHome(){
     ${storyCards()}
   </div>
 </section>
+${newsletterSection()}
 ${donateSection()}`;
 }
 
@@ -660,7 +685,7 @@ function pageProject(k){
   <section class="pad" style="padding-top:0"><div class="wrap">
     <div style="position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/8;background:#000" class="reveal">
       <video id="farmvid" src="video.mp4#t=17.5,30" muted playsinline autoplay preload="metadata" style="width:100%;height:100%;object-fit:cover"></video>
-      <div style="position:absolute;left:2rem;bottom:1.6rem;color:#fff;font-family:var(--serif);font-size:1.5rem;font-style:italic;text-shadow:0 2px 12px rgba(0,0,0,.5)">The farm land in Odahare, from above</div>
+      <div style="position:absolute;left:2rem;bottom:1.6rem;color:#fff;font-family:var(--serif);font-size:1.5rem;font-style:italic;text-shadow:0 2px 12px rgba(0,0,0,.5)">The farm land in Odhare, from above</div>
     </div>
   </div></section>` : '';
   return `
@@ -702,12 +727,12 @@ function pageAbout(){
     <div class="eyebrow reveal">Who we are</div>
     <h2 class="section-title reveal">A complete plan, <em>from first need to lasting future.</em></h2>
     <div class="prose">
-      <p class="reveal">CCDP — सृजनशील बालविकास कार्यक्रम — begins by looking closely at the communities around us, searching out children whose needs might otherwise go unnoticed. We believe children are best cared for in their own homes, so wherever possible we support them right where they are: with school materials, financial help for their families, and village schools like the one in Odahare.</p>
-      <p class="reveal">For children who have no home and no family to care for them, our Children Home offers safety, education, play and love. And to make sure this work can continue for generations, we have begun a farm in Odahare that will one day help sustain it all.</p>
+      <p class="reveal">CCDP — सृजनशील बालविकास कार्यक्रम — begins by looking closely at the communities around us, searching out children whose needs might otherwise go unnoticed. We believe children are best cared for in their own homes, so wherever possible we support them right where they are: with school materials, financial help for their families, and village schools like the one in Odhare.</p>
+      <p class="reveal">For children who have no home and no family to care for them, our Children Home offers safety, education, play and love. And to make sure this work can continue for generations, we have begun a farm in Odhare that will one day help sustain it all.</p>
       <p class="reveal">None of this happens alone. CCDP is carried by friends in Nepal and around the world — including EFCDC, Peter’s Project, and many churches and individuals overseas — who give their time, encouragement and support.</p>
     </div>
   </div>
-  <img class="reveal" src="${img('odahare-village-school-5.jpg')}" alt="A student at the Odahare village school">
+  <img class="reveal" src="${img('odhare-village-school-5.jpg')}" alt="A student at the Odhare village school">
 </div></section>
 
 <section class="pad stories-bg"><div class="wrap">
@@ -715,22 +740,22 @@ function pageAbout(){
   <h2 class="section-title reveal">Identify · Support · Care · <em>Sustain</em></h2>
   <div class="features">
     <div class="feature reveal"><div class="ic">◎</div><h4>Identify</h4><p>We scan our area for children and families in need — especially those others overlook.</p></div>
-    <div class="feature reveal"><div class="ic">✎</div><h4>Support in-village</h4><p>Educational materials, family support and the Odahare Village School keep children learning at home.</p></div>
+    <div class="feature reveal"><div class="ic">✎</div><h4>Support in-village</h4><p>Educational materials, family support and the Odhare Village School keep children learning at home.</p></div>
     <div class="feature reveal"><div class="ic">⌂</div><h4>Care</h4><p>The most vulnerable find a loving family at the Children Home in Pokhara.</p></div>
     <div class="feature reveal"><div class="ic">🌱</div><h4>Sustain</h4><p>A newly started farm to fund and secure the work for the future.</p></div>
   </div>
 </div></section>
 
 <section class="pad"><div class="wrap split">
-  <img class="reveal" src="${img('shankar-portrait.jpg')}" alt="Shankar Panta, founder of CCDP" style="object-position:center 30%">
+  <img class="reveal" src="${img('shankar-portrait.jpg')}" alt="Shankar Pantha, founder of CCDP" style="object-position:center 30%">
   <div>
     <div class="eyebrow reveal">Our founder</div>
     <h2 class="section-title reveal">Shankar’s <em>story</em></h2>
     <div class="prose">
-      <p class="reveal">Shankar Panta grew up in deep poverty. His mother left the family, his father later died, and he could not go to school. When he developed leprosy, even neighbours and relatives turned away from him.</p>
+      <p class="reveal">Shankar Pantha grew up in deep poverty. His mother left the family, his father later died, and he could not go to school. When he developed leprosy, even neighbours and relatives turned away from him.</p>
       <p class="reveal">At INF’s Green Pastures Hospital in Pokhara he received treatment — and much more: care, love, hope, the Gospel, and the chance to learn to read and write. With help from the hospital’s socio-economic service he went to school, passed his SLC, and returned to Green Pastures as a literacy teacher.</p>
       <p class="reveal">Inspired by a simple line he once read — that a dream shared with others can become fruitful — he began sharing his vision. Together with his wife Bishnu, that dream became CCDP.</p>
-      <blockquote class="reveal">“Being father to many children is a blessing, and I am happy with that.”<cite>Shankar Panta</cite></blockquote>
+      <blockquote class="reveal">“Being father to many children is a blessing, and I am happy with that.”<cite>Shankar Pantha</cite></blockquote>
       <a href="#story-shankar" class="btn btn-dark reveal">Read Shankar’s full story <span class="arrow">→</span></a>
     </div>
   </div>
@@ -745,9 +770,9 @@ ${ctaBand('Walk alongside us — become part of the CCDP family.')}`;
 }
 
 function pageGallery(){
-  const cats=[['all','All'],['odahare-school','Village School'],['scholarship','Scholarship'],['children-home','Children Home'],['farm','Farm']];
+  const cats=[['all','All'],['odhare-school','Village School'],['scholarship','Scholarship'],['children-home','Children Home'],['farm','Farm']];
   return `
-<header class="phero short"><img src="${img('odahare-village-school-6.jpg')}" alt="Children drawing under a tree">
+<header class="phero short"><img src="${img('odhare-village-school-6.jpg')}" alt="Children drawing under a tree">
  <div class="in"><div class="crumbs"><a href="#home">Home</a> · Gallery</div><h1>Gallery</h1><p>Everyday moments from our village school, scholarship families, the Children Home and the farm.</p></div></header>
 <section class="pad gal-page"><div class="wrap">
   <div class="filters">${cats.map((c,i)=>`<button data-c="${c[0]}" class="${i?'':'on'}">${c[1]}</button>`).join('')}</div>
@@ -776,44 +801,44 @@ ${nextBand(k,Object.keys(STORIES),'Next story')}`;
 function pageShankar(){
   return storyShell('story-shankar','From a childhood of poverty and leprosy to “father” of many — the story behind CCDP.',`
   <div class="eyebrow reveal">Founder’s story</div>
-  <p class="drop reveal">Shankar Panta knows what it is to go without. As a boy he often did not have enough food to eat each day, nor decent clothes to wear. His mother left the family — Shankar, his younger sister, two older brothers and their father — and later his father died. Poverty kept all of the children out of school.</p>
+  <p class="drop reveal">Shankar Pantha knows what it is to go without. As a boy he often did not have enough food to eat each day, nor decent clothes to wear. His mother left the family — Shankar, his younger sister, two older brothers and their father — and later his father died. Poverty kept all of the children out of school.</p>
   <p class="reveal">Then came leprosy. In his village, people believed it was incurable and contagious. Shankar was shunned by neighbours, even at times by relatives and family. Poor, without parents, unable to read, and ill — “that thing hurt me a lot,” he remembers. “I wanted to go to school and be some valuable person, first of all for myself, and do something in future.”</p>
-  <figure class="reveal port"><img src="${img('shankar-portrait.jpg')}" alt="Shankar Panta"><figcaption>Shankar Panta, founder of CCDP</figcaption></figure>
+  <figure class="reveal port"><img src="${img('shankar-portrait.jpg')}" alt="Shankar Pantha"><figcaption>Shankar Pantha, founder of CCDP</figcaption></figure>
   <h3 class="reveal">Green Pastures</h3>
   <p class="reveal">In the middle of those dark years, Shankar was brought to INF’s Green Pastures Hospital in Pokhara for treatment. There he received far more than medicine: care, love, hope — and, for the first time, the Gospel. He trusted in God and began to pray for the thing he wanted most: a chance to go to school.</p>
   <p class="reveal">With help from the hospital’s Socio-Economic Service, that prayer was answered. Shankar learned to read and write, studied hard, passed his SLC, and was offered a job back at Green Pastures as a literacy teacher — the same place he himself had first become literate, learning from teachers Ash Bahadur Nepali and Sister Dorothy. Now he taught adult leprosy patients and the children of patients.</p>
-  <blockquote class="reveal">“All the love I got reflected the love of God to me… I wanted to reflect to others from my life what I have got from God and the people of God.”<cite>Shankar Panta</cite></blockquote>
+  <blockquote class="reveal">“All the love I got reflected the love of God to me… I wanted to reflect to others from my life what I have got from God and the people of God.”<cite>Shankar Pantha</cite></blockquote>
   <h3 class="reveal">A dream, shared</h3>
   <p class="reveal">One day, reading a Christian magazine, Shankar came across a line that stayed with him: if somebody has a dream, that dream needs to be shared with others so it can become fruitful. He thought of all the children who might be facing the same poverty and illness he had faced — and he began to share his vision with Nepali and foreign friends alike. That is how the work with children began.</p>
   <h3 class="reveal">Shankar and Bishnu</h3>
   <p class="reveal">When Shankar decided to marry, a friend told him about Bishnu, a strong believer who knew Christ well. He prayed for her, went to meet her and asked — and she said yes. After an engagement in Butwal, arranged with church leaders, they were married at Naya Gaun Church, surrounded and blessed by many friends.</p>
-  <figure class="reveal port"><img src="${img('shankar-bishnu.jpg')}" alt="Shankar and Bishnu Panta"><figcaption>Shankar and Bishnu — partners in life and in the work of CCDP</figcaption></figure>
+  <figure class="reveal port"><img src="${img('shankar-bishnu.jpg')}" alt="Shankar and Bishnu Pantha"><figcaption>Shankar and Bishnu — partners in life and in the work of CCDP</figcaption></figure>
   <p class="reveal">When Shankar shared his vision for children, Bishnu said yes to that too. Together they shared it with others, and friends in Nepal and abroad began to help — with time, encouragement and support. “Sometimes we find difficulties,” Shankar says, “but our many friends always trust us and help CCDP in many ways. This always gives us strength to continue.”</p>
   <h3 class="reveal">Father to many</h3>
   <p class="reveal">Today Shankar is proud to be a father to many wonderful children, each with their own talents and gifts. Through CCDP — and with partners such as EFCDC, Peter’s Project and many overseas churches and individuals — children from needy families can go to school and stay there, even those who had once dropped out.</p>
-  <blockquote class="reveal">“We all are doing something for the underprivileged children, from all over the world, together.”<cite>Shankar Panta</cite></blockquote>
+  <blockquote class="reveal">“We all are doing something for the underprivileged children, from all over the world, together.”<cite>Shankar Pantha</cite></blockquote>
   <h3 class="reveal">Dreams for tomorrow</h3>
-  <p class="reveal">Shankar’s hopes for the future are practical and big-hearted: to register CCDP’s land and new building in the organisation’s own name; to support many more children through school; to acquire more land in Odahare for income-generating farming that benefits both CCDP and the villagers; to build a six-room children home — and perhaps one day a school — there; and to find ways for CCDP to earn its own income so it can help others.</p>
-  <h3 class="reveal">The verse that carried him</h3>
-  <p class="reveal">“Love is a very powerful thing,” Shankar says. After his mother left and his father died, it was the love of strangers — Nepali and foreign — at Green Pastures that gave him hope. The words that carried him are the ones Jesus called the greatest: love God, and love your neighbour as yourself (Matthew 22:37–40), and do to others what you would have them do to you (Matthew 7:12).</p>
-  <blockquote class="reveal">“Even if nobody loves us and cares for us, we should at least love them.”<cite>Shankar Panta</cite></blockquote>`);
+  <p class="reveal">Shankar’s hopes for the future are practical and big-hearted: to register CCDP’s land and new building in the organisation’s own name; to support many more children through school; to acquire more land in Odhare for income-generating farming that benefits both CCDP and the villagers; to build a six-room children home — and perhaps one day a school — there; and to find ways for CCDP to earn its own income so it can help others.</p>
+  <h3 class="reveal">What carried him</h3>
+  <p class="reveal">“Love is a very powerful thing,” Shankar says. After his mother left and his father died, it was the love of strangers — Nepali and foreign — at Green Pastures that gave him hope.</p>
+  <blockquote class="reveal">“Even if nobody loves us and cares for us, we should at least love them.”<cite>Shankar Pantha</cite></blockquote>`);
 }
 
-function pageShristhi(){
-  return storyShell('story-shristhi','Steady support through school, and a young woman stepping confidently into her future.',`
+function pageShristi(){
+  return storyShell('story-shristi','Steady support through school, and a young woman stepping confidently into her future.',`
   <div class="eyebrow reveal">A student’s journey</div>
-  <p class="drop reveal">When Shristhi first came to know CCDP, staying in school was far from certain. Her family worked hard, but school fees, books and uniforms were often more than they could manage — and like many girls in her situation, she risked having to leave her studies behind.</p>
-  <p class="reveal">Through CCDP’s Scholarship Programme, Shristhi received the support she needed year after year: school materials at the start of each term, help with fees, and — just as importantly — people who believed in her and checked in on her progress.</p>
+  <p class="drop reveal">When Shristi first came to know CCDP, staying in school was far from certain. Her family worked hard, but school fees, books and uniforms were often more than they could manage — and like many girls in her situation, she risked having to leave her studies behind.</p>
+  <p class="reveal">Through CCDP’s Scholarship Programme, Shristi received the support she needed year after year: school materials at the start of each term, help with fees, and — just as importantly — people who believed in her and checked in on her progress.</p>
   <blockquote class="reveal">“Children who are given a chance will use their gifts to become better people for the future.”<cite>The CCDP vision</cite></blockquote>
-  <p class="reveal">Today Shristhi wears her school blazer and tie with quiet pride. She is focused, determined and full of plans — a living reminder of why CCDP believes that a little steady support, given at the right time, can change the whole direction of a life.</p>
-  <p class="reveal">Her story is still being written. With your help, many more children like Shristhi can stay in school and step into the future they dream of.</p>`);
+  <p class="reveal">Today Shristi wears her school blazer and tie with quiet pride. She is focused, determined and full of plans — a living reminder of why CCDP believes that a little steady support, given at the right time, can change the whole direction of a life.</p>
+  <p class="reveal">Her story is still being written. With your help, many more children like Shristi can stay in school and step into the future they dream of.</p>`);
 }
 
 function pageAgm(){
   return storyShell('story-agm','On 13 September 2026, members gathered at the Children Home building in Pokhara for CCDP’s 14th Annual General Assembly.',`
   <div class="eyebrow reveal">News · 13 September 2026</div>
   <p class="drop reveal">On Sunday, 13 September 2026 (28 Bhadra 2083), members and friends of CCDP came together for our 14th Annual General Assembly, held at the Children Home building in Dhungesanghu, Pokhara-15.</p>
-  <p class="reveal">The assembly was a chance to look back with gratitude on another year of work among children — in the Odahare village school, through the Scholarship Programme, at the Children Home and on the newly started farm — and to look ahead to the plans and needs of the coming year.</p>
+  <p class="reveal">The assembly was a chance to look back with gratitude on another year of work among children — in the Odhare village school, through the Scholarship Programme, at the Children Home and on the newly started farm — and to look ahead to the plans and needs of the coming year.</p>
   <img class="reveal" src="${img('agm-photo-2.jpg')}" alt="Members at the head table during the 14th AGM" style="border-radius:16px;margin:2rem 0">
   <p class="reveal">The assembly also introduced CCDP’s executive committee and advisors, who will guide the organisation with care, transparency and accountability. We are deeply thankful to every member who gives their time and wisdom to this work.</p>
   <h3 class="reveal">Meet the Board</h3>
@@ -824,9 +849,9 @@ function pageAgm(){
 
 /* ============ ROUTER ============ */
 const ROUTES={home:[pageHome,afterHome],about:[pageAbout],gallery:[pageGallery,afterGallery],
-  'story-shankar':[pageShankar],'story-shristhi':[pageShristhi],'story-agm':[pageAgm]};
+  'story-shankar':[pageShankar],'story-shristi':[pageShristi],'story-agm':[pageAgm]};
 PORDER.forEach(k=>ROUTES[k]=[()=>pageProject(k),()=>afterProject(k)]);
-const HOME_ANCHORS={projects:'projects-sec',stories:'stories-sec',donate:'donate-sec',header:'header'};
+const HOME_ANCHORS={projects:'projects-sec',stories:'stories-sec',donate:'donate-sec',newsletter:'newsletter-sec',header:'header'};
 let current=null;
 
 function render(){

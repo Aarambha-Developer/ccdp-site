@@ -12,15 +12,16 @@ There is no database, no CMS and no build step. Any ordinary web hosting will wo
 ```
 ccdp-website/
 ├── index.html          ← the whole website (all pages, styles and scripts)
+├── newsletter/          ← English and Nepali newsletter PDFs
 ├── video.mp4           ← opening film on the home page (~10 MB)
 ├── README.md           ← this file
 └── img/
     ├── header.jpg, logo.png, logo-mark.png, video-poster.jpg
-    ├── odahare-village-school-*.jpg
+    ├── odhare-village-school-*.jpg
     ├── scholarship-*.jpg
     ├── children-home-*.jpg
     ├── farm-featured.jpg
-    ├── shankar-portrait.jpg, shankar-bishnu.jpg, shristhi.jpg
+    ├── shankar-portrait.jpg, shankar-bishnu.jpg, shristi.jpg
     ├── agm-*.jpg
     └── board/          ← one portrait per board member
 ```
@@ -32,7 +33,7 @@ Keep the folder structure exactly as it is. The site loads files by relative pat
 **Shared hosting (cPanel, Plesk, etc.)**
 1. Unzip this folder on your computer.
 2. Open File Manager, or connect by FTP/SFTP (for example with FileZilla).
-3. Upload the **contents** of the folder (`index.html`, `video.mp4`, `img/`) into the web root, usually `public_html/` or `www/`.
+3. Upload the **contents** of the folder (`index.html`, `video.mp4`, `img/`, `newsletter/`) into the web root, usually `public_html/` or `www/`.
    Don't upload the outer folder itself, or the site will appear at `yourdomain.org/ccdp-website/`.
 4. Visit the domain. The home page should open with the video.
 
@@ -51,12 +52,12 @@ All pages live inside `index.html` and switch using the part of the URL after `#
 | Home | `/` or `/#home` |
 | About Us | `/#about` |
 | Gallery | `/#gallery` |
-| Odahare Village School | `/#odahare-school` |
+| Odhare Village School | `/#odhare-school` |
 | Scholarship Programme | `/#scholarship` |
 | Children Home | `/#children-home` |
 | The Farm | `/#farm` |
 | Shankar's Story | `/#story-shankar` |
-| Shristhi's Story | `/#story-shristhi` |
+| Shristi's Story | `/#story-shristi` |
 | 14th AGM & New Board | `/#story-agm` |
 | Home sections | `/#projects`, `/#stories`, `/#donate`, `/#contact` |
 
@@ -68,16 +69,12 @@ Open `index.html` in any text editor (VS Code, Notepad++), use **Find** (Ctrl+F)
 
 | What | Search for | Replace with |
 |---|---|---|
-| Phone number | `+977 98XX-XXXXXX` and `tel:+9779800000000` | the real number, in both places |
-| Bank name | `[Bank name]` | e.g. `Nabil Bank Ltd.` |
-| Account number | `XXXX XXXX XXXX` and `data-c="XXXXXXXXXXXX"` | the real account number, in both places |
-| SWIFT code | `XXXXNPKA` (appears twice) | the real SWIFT/BIC code |
 | PayPal | `business=ccdpnepal%40gmail.com` (appears twice) | the email of CCDP's PayPal account, or a PayPal *hosted button* link (see below) |
 | Facebook | `https://www.facebook.com/` | the CCDP Facebook page URL |
 | Instagram | `https://www.instagram.com/` | the CCDP Instagram URL |
 | YouTube | `https://www.youtube.com/` | the CCDP YouTube URL |
 | WhatsApp | `https://wa.me/` | `https://wa.me/9779XXXXXXXXX` (number with no + or spaces) |
-| Placeholder notes | `PayPal account to be confirmed` and `Bank details are placeholders` | delete these two sentences once the details are real |
+| Placeholder notes | `PayPal account to be confirmed` | delete this sentence once PayPal is confirmed |
 
 **PayPal (recommended):** in the PayPal Business account, go to *Pay & Get Paid → Donate button*, create a button, and copy its link
 (`https://www.paypal.com/donate/?hosted_button_id=XXXX`). Then, in `index.html`, find `function bindDonate` and the `id="ppbtn"` link and use that URL instead of the `business=` one.
@@ -101,11 +98,11 @@ Everything editable is near the top of the `<script>` section in `index.html`:
 - **`PHOTOS`**: every gallery photo, with its title (`t:`) and caption (`c:`). Edit the text between the quotes.
   To add a photo, put the file in `img/` and add a line such as
   `{f:'new-photo.jpg',p:'scholarship',t:'Title',c:'Caption'},`
-  (`p:` must be `odahare-school`, `scholarship`, `children-home` or `farm`).
+  (`p:` must be `odhare-school`, `scholarship`, `children-home` or `farm`).
 - **`BOARD`**: board member names and roles. Portraits are in `img/board/`.
 - **`PROJECTS`**: the text, quote and four highlight boxes for each project page.
-- **Story text**: search for `function pageShankar`, `function pageShristhi` or `function pageAgm`.
-  **Shristhi's story is a draft written without real details, so please replace it with her actual story.**
+- **Story text**: search for `function pageShankar`, `function pageShristi` or `function pageAgm`.
+  **Shristi's story is a draft written without real details, so please replace it with her actual story.**
 - **About Us text**: search for `function pageAbout`.
 
 Use the straight quote `'` carefully inside these texts. If a sentence needs an apostrophe, use the curly `’` (as the existing text does), or the page may break.
